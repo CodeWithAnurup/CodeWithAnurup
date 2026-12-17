@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Anurup Samanta — 3D ML Portfolio Cockpit</title>
+  <style>
+    :root {
+      --bg: #070B14;
+      --panel: rgba(15, 23, 42, 0.72);
+      --border: rgba(148, 163, 184, 0.18);
+      --cyan: #00F5D4;
+      --violet: #8B5CF6;
+      --cobalt: #3B82F6;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 40%, #0F172A 0%, #070B14 75%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    #scene {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      cursor: grab;
+      touch-action: none;
+    }
+    #scene:active { cursor: grabbing; }
+
+    .hud-top {
+      position: fixed;
+      top: 18px;
+      left: 18px;
+      right: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .glass-card {
+      pointer-events: auto;
+      background: var(--panel);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+    }
+    .bio-card { max-width: 440px; }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--cyan);
+      margin-bottom: 8px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 10px var(--cyan);
+      animation: pulse 1.5s infinite ease-in-out;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.85); }
+    }
+    h1 {
+      font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      margin-bottom: 4px;
+    }
+    .role {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      color: var(--cyan);
+      margin-bottom: 8px;
+    }
+    .bio-text {
+      font-size: 0.84rem;
+      line-height: 1.45;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid var(--border);
+      background: rgba(7, 11, 20, 0.75);
+      transition: border-color 0.2s, transform 0.15s, box-shadow 0.2s;
+    }
+    .btn:hover {
+      border-color: var(--cyan);
+      transform: translateY(-1px);
+      box-shadow: 0 0 14px rgba(0, 245, 212, 0.22);
+    }
+    .btn-primary {
+      background: rgba(0, 245, 212, 0.14);
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+    .hud-hint {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+      max-width: 270px;
+      text-align: right;
+    }
+    .hud-bottom {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px 12px;
+      max-width: calc(100vw - 24px);
+    }
+    .node-chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.73rem;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: rgba(7, 11, 20, 0.8);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .node-chip:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+    #tooltip {
+      position: fixed;
+      pointer-events: none;
+      z-index: 20;
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: rgba(7, 11, 20, 0.92);
+      border: 1px solid var(--cyan);
+      color: var(--text);
+      font-size: 0.78rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      display: none;
+      box-shadow: 0 0 18px rgba(0, 245, 212, 0.25);
+    }
+    @media (max-width: 720px) {
+      .hud-hint { display: none; }
+      .bio-card { max-width: 100%; padding: 12px 14px; }
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <header class="hud-top">
+    <div class="glass-card bio-card">
+      <div class="status-pill"><span class="dot"></span>3D NEURAL COCKPIT // ONLINE</div>
+      <h1>ANURUP SAMANTA</h1>
+      <div class="role">DATA SCIENTIST · ML ENGINEER</div>
+      <p class="bio-text">
+        B.Tech CST '26 (JIS College of Engineering, Kalyani) · AICTE OIB-SIP Data Science Intern.
+        Engineering XGBoost, SARIMAX &amp; Scikit-learn pipelines deployed via FastAPI, React &amp; Docker.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/CodeWithAnurup" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/anurup-samanta" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:anurupsamanta62@gmail.com">Email</a>
+        <a class="btn" href="https://github.com/CodeWithAnurup/CodeWithAnurup" target="_blank" rel="noopener">Resume / Profile</a>
+      </div>
+    </div>
+
+    <div class="glass-card hud-hint">
+      DRAG TO ORBIT · SCROLL TO ZOOM<br/>
+      CLICK ANY FLOATING 3D MODULE TO OPEN REPOSITORY
+    </div>
+  </header>
+
+  <nav class="glass-card hud-bottom" aria-label="Flagship Projects">
+    <a class="node-chip" href="https://github.com/CodeWithAnurup/Car-Valuation-ML" target="_blank" rel="noopener">01 Car Dekho (R² 0.78)</a>
+    <a class="node-chip" href="https://github.com/CodeWithAnurup/PJME-Energy-Demand-Forecasting" target="_blank" rel="noopener">02 PJME Energy (SARIMAX)</a>
+    <a class="node-chip" href="https://github.com/CodeWithAnurup/california-housing-price-prediction" target="_blank" rel="noopener">03 Housing (RMSE -69.2%)</a>
+    <a class="node-chip" href="https://github.com/CodeWithAnurup/Churn-Prediction" target="_blank" rel="noopener">04 Bank Churn (ROC-AUC)</a>
+    <a class="node-chip" href="https://github.com/CodeWithAnurup/Diwali-sales-DS-project" target="_blank" rel="noopener">05 Diwali Sales EDA</a>
+  </nav>
+
+  <div id="tooltip"></div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    const canvas = document.getElementById('scene');
+    const tooltip = document.getElementById('tooltip');
+
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x070b14, 0.032);
+
+    const camera = new THREE.PerspectiveCamera(52, window.innerWidth / window.innerHeight, 0.1, 150);
+    camera.position.set(0, 2.2, 11.5);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.05;
+    controls.minDistance = 5.5;
+    controls.maxDistance = 20;
+    controls.autoRotate = true;
+    controls.autoRotateSpeed = 0.55;
+
+    // Neural Particle Galaxy
+    const particleCount = 1400;
+    const positions = new Float32Array(particleCount * 3);
+    const colors = new Float32Array(particleCount * 3);
+    const palette = [
+      new THREE.Color('#00F5D4'),
+      new THREE.Color('#3B82F6'),
+      new THREE.Color('#8B5CF6')
+    ];
+
+    for (let i = 0; i < particleCount; i++) {
+      const radius = 3.2 + Math.random() * 14;
+      const angle = Math.random() * Math.PI * 2;
+      const spreadY = (Math.random() - 0.5) * 6.5;
+      positions[i * 3] = Math.cos(angle) * radius;
+      positions[i * 3 + 1] = spreadY;
+      positions[i * 3 + 2] = Math.sin(angle) * radius;
+
+      const c = palette[i % palette.length];
+      colors[i * 3] = c.r;
+      colors[i * 3 + 1] = c.g;
+      colors[i * 3 + 2] = c.b;
+    }
+
+    const galaxyGeo = new THREE.BufferGeometry();
+    galaxyGeo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+    galaxyGeo.setAttribute('color', new THREE.BufferAttribute(colors, 3));
+    const galaxyMat = new THREE.PointsMaterial({
+      size: 0.075,
+      vertexColors: true,
+      transparent: true,
+      opacity: 0.85
+    });
+    const galaxy = new THREE.Points(galaxyGeo, galaxyMat);
+    scene.add(galaxy);
+
+    // Glowing Wireframe Icosahedron Core
+    const coreGroup = new THREE.Group();
+    const outerIco = new THREE.Mesh(
+      new THREE.IcosahedronGeometry(1.55, 1),
+      new THREE.MeshBasicMaterial({ color: 0x00f5d4, wireframe: true, transparent: true, opacity: 0.55 })
+    );
+    const innerIco = new THREE.Mesh(
+      new THREE.IcosahedronGeometry(0.95, 0),
+      new THREE.MeshBasicMaterial({ color: 0x8b5cf6, wireframe: true, transparent: true, opacity: 0.85 })
+    );
+    const orbitRing = new THREE.Mesh(
+      new THREE.TorusGeometry(2.35, 0.018, 12, 96),
+      new THREE.MeshBasicMaterial({ color: 0x3b82f6, transparent: true, opacity: 0.45 })
+    );
+    orbitRing.rotation.x = Math.PI / 2.4;
+    coreGroup.add(outerIco, innerIco, orbitRing);
+    scene.add(coreGroup);
+
+    // 4 Clickable 3D Holographic Project Panels
+    const projects = [
+      {
+        code: '01 // CAR DEKHO ML',
+        metric: 'R² = 0.78 · 3,517 rows',
+        stack: 'XGBoost · FastAPI · React · Docker',
+        accent: '#00F5D4',
+        url: 'https://github.com/CodeWithAnurup/Car-Valuation-ML'
+      },
+      {
+        code: '02 // PJME ENERGY',
+        metric: 'SARIMAX · 145K+ hourly',
+        stack: 'Time Series · ADF · Seasonal Decomp',
+        accent: '#8B5CF6',
+        url: 'https://github.com/CodeWithAnurup/PJME-Energy-Demand-Forecasting'
+      },
+      {
+        code: '03 // CALIFORNIA HOUSING',
+        metric: 'RMSE ↓ 69.2%',
+        stack: 'Scikit-learn · Scaling · Imputation',
+        accent: '#3B82F6',
+        url: 'https://github.com/CodeWithAnurup/california-housing-price-prediction'
+      },
+      {
+        code: '04 // BANK CHURN',
+        metric: 'ROC-AUC · Classification',
+        stack: 'Random Forest · LogReg · Metrics',
+        accent: '#00F5D4',
+        url: 'https://github.com/CodeWithAnurup/Churn-Prediction'
+      }
+    ];
+
+    function makePanelTexture(proj, highlighted = false) {
+      const c = document.createElement('canvas');
+      c.width = 512;
+      c.height = 256;
+      const ctx = c.getContext('2d');
+
+      ctx.fillStyle = highlighted ? 'rgba(15, 23, 42, 0.96)' : 'rgba(7, 11, 20, 0.88)';
+      ctx.fillRect(0, 0, c.width, c.height);
+
+      ctx.strokeStyle = proj.accent;
+      ctx.lineWidth = highlighted ? 8 : 4;
+      ctx.strokeRect(6, 6, c.width - 12, c.height - 12);
+
+      ctx.fillStyle = proj.accent;
+      ctx.font = 'bold 22px ui-monospace, monospace';
+      ctx.fillText(proj.code, 28, 52);
+
+      ctx.fillStyle = '#F8FAFC';
+      ctx.font = 'bold 38px sans-serif';
+      ctx.fillText(proj.metric, 28, 118);
+
+      ctx.fillStyle = '#94A3B8';
+      ctx.font = '21px ui-monospace, monospace';
+      ctx.fillText(proj.stack, 28, 166);
+
+      ctx.fillStyle = proj.accent;
+      ctx.font = 'bold 20px ui-monospace, monospace';
+      ctx.fillText('[ CLICK TO LAUNCH REPO ↗ ]', 28, 218);
+
+      return new THREE.CanvasTexture(c);
+    }
+
+    const panelMeshes = [];
+    const orbitRadius = 4.9;
+
+    projects.forEach((proj, idx) => {
+      const baseTex = makePanelTexture(proj, false);
+      const hoverTex = makePanelTexture(proj, true);
+      const mat = new THREE.MeshBasicMaterial({
+        map: baseTex,
+        transparent: true,
+        side: THREE.DoubleSide
+      });
+      const mesh = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 1.6), mat);
+      const angle = (idx / projects.length) * Math.PI * 2;
+      mesh.userData = { proj, baseTex, hoverTex, angle, phase: idx * 1.4 };
+      scene.add(mesh);
+      panelMeshes.push(mesh);
+    });
+
+    // Raycasting for hover & click
+    const raycaster = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    let hoveredMesh = null;
+    let pointerDownPos = { x: 0, y: 0 };
+
+    function updatePointer(clientX, clientY) {
+      pointer.x = (clientX / window.innerWidth) * 2 - 1;
+      pointer.y = -(clientY / window.innerHeight) * 2 + 1;
+    }
+
+    window.addEventListener('pointermove', (e) => {
+      updatePointer(e.clientX, e.clientY);
+      raycaster.setFromCamera(pointer, camera);
+      const hits = raycaster.intersectObjects(panelMeshes);
+
+      if (hits.length > 0) {
+        const hit = hits[0].object;
+        if (hoveredMesh !== hit) {
+          if (hoveredMesh) hoveredMesh.material.map = hoveredMesh.userData.baseTex;
+          hoveredMesh = hit;
+          hoveredMesh.material.map = hoveredMesh.userData.hoverTex;
+          hoveredMesh.scale.set(1.07, 1.07, 1.07);
+        }
+        canvas.style.cursor = 'pointer';
+        tooltip.style.display = 'block';
+        tooltip.style.left = `${e.clientX + 14}px`;
+        tooltip.style.top = `${e.clientY + 14}px`;
+        tooltip.textContent = `${hit.userData.proj.code} — Open GitHub ↗`;
+      } else {
+        if (hoveredMesh) {
+          hoveredMesh.material.map = hoveredMesh.userData.baseTex;
+          hoveredMesh.scale.set(1, 1, 1);
+          hoveredMesh = null;
+        }
+        canvas.style.cursor = 'grab';
+        tooltip.style.display = 'none';
+      }
+    });
+
+    canvas.addEventListener('pointerdown', (e) => {
+      pointerDownPos = { x: e.clientX, y: e.clientY };
+    });
+
+    canvas.addEventListener('pointerup', (e) => {
+      const dx = e.clientX - pointerDownPos.x;
+      const dy = e.clientY - pointerDownPos.y;
+      if (Math.hypot(dx, dy) > 8) return;
+
+      updatePointer(e.clientX, e.clientY);
+      raycaster.setFromCamera(pointer, camera);
+      const hits = raycaster.intersectObjects(panelMeshes);
+      if (hits.length > 0) {
+        window.open(hits[0].object.userData.proj.url, '_blank', 'noopener');
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    const clock = new THREE.Clock();
+    function animate() {
+      requestAnimationFrame(animate);
+      const t = clock.getElapsedTime();
+
+      outerIco.rotation.y = t * 0.25;
+      outerIco.rotation.x = t * 0.14;
+      innerIco.rotation.y = -t * 0.4;
+      galaxy.rotation.y = t * 0.025;
+
+      panelMeshes.forEach((mesh) => {
+        const a = mesh.userData.angle + t * 0.14;
+        mesh.position.x = Math.cos(a) * orbitRadius;
+        mesh.position.z = Math.sin(a) * orbitRadius;
+        mesh.position.y = Math.sin(t * 1.1 + mesh.userData.phase) * 0.45;
+        mesh.lookAt(camera.position);
+      });
+
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+  </script>
+</body>
+</html>

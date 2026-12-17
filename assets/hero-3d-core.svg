@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="100%" role="img" aria-label="Anurup Samanta - Data Scientist and ML Engineer 3D Telemetry Hero">
+  <defs>
+    <linearGradient id="bgObsidian" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1222"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.95"/>
+      <stop offset="40%" stop-color="#3B82F6" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="slabTop1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="slabTop2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="slabTop3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0.18"/>
+    </linearGradient>
+    <filter id="glowCyan" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="heroClip">
+      <rect x="2" y="2" width="996" height="316" rx="16"/>
+    </clipPath>
+    <style><![CDATA[
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .scanline { animation: scanMove 4.8s linear infinite; }
+      .layer1 { animation: floatA 4.2s ease-in-out infinite; }
+      .layer2 { animation: floatB 4.2s ease-in-out infinite; }
+      .layer3 { animation: floatC 4.2s ease-in-out infinite; }
+      .core-orb {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: orbPulse 2.8s ease-in-out infinite;
+      }
+      .orbit-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spinSlow 14s linear infinite;
+      }
+      .orbit-ring-rev {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spinRev 10s linear infinite;
+      }
+      .blink-led { animation: ledBlink 1.3s ease-in-out infinite; }
+      .telemetry-pulse { animation: textPulse 2.4s ease-in-out infinite; }
+      .data-flow {
+        stroke-dasharray: 5 5;
+        animation: dashUp 1.4s linear infinite;
+      }
+      @keyframes scanMove {
+        0% { transform: translateY(-40px); }
+        100% { transform: translateY(340px); }
+      }
+      @keyframes floatA {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-7px); }
+      }
+      @keyframes floatB {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes floatC {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(3px); }
+      }
+      @keyframes orbPulse {
+        0%, 100% { transform: scale(0.95); opacity: 0.85; }
+        50% { transform: scale(1.08); opacity: 1; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes ledBlink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+      @keyframes textPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.65; }
+      }
+      @keyframes dashUp {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: 20; }
+      }
+    ]]></style>
+  </defs>
+
+  <!-- Base Frame -->
+  <rect x="2" y="2" width="996" height="316" rx="16" fill="url(#bgObsidian)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Perspective Grid Floor -->
+    <g stroke="#1E293B" stroke-width="1" opacity="0.7">
+      <line x1="0" y1="265" x2="1000" y2="265"/>
+      <line x1="0" y1="283" x2="1000" y2="283"/>
+      <line x1="0" y1="304" x2="1000" y2="304"/>
+      <line x1="120" y1="245" x2="-40" y2="320"/>
+      <line x1="260" y1="245" x2="160" y2="320"/>
+      <line x1="400" y1="245" x2="360" y2="320"/>
+      <line x1="540" y1="245" x2="560" y2="320"/>
+      <line x1="680" y1="245" x2="760" y2="320"/>
+      <line x1="820" y1="245" x2="960" y2="320"/>
+    </g>
+
+    <!-- Ambient Glows -->
+    <ellipse cx="220" cy="175" rx="170" ry="105" fill="#3B82F6" opacity="0.08"/>
+    <ellipse cx="760" cy="130" rx="220" ry="110" fill="#8B5CF6" opacity="0.08"/>
+
+    <!-- Left Scene: 3D Isometric Cube Stack + Orbiting Neural Sphere -->
+    <g transform="translate(20, 12)">
+      <!-- Vertical Data Spine -->
+      <line x1="190" y1="62" x2="190" y2="248" stroke="#00F5D4" stroke-width="1.5" class="data-flow" opacity="0.65"/>
+
+      <!-- Orbiting Neural Network Rings around Core -->
+      <g transform="translate(190, 152)">
+        <g class="orbit-ring">
+          <ellipse cx="0" cy="0" rx="126" ry="44" fill="none" stroke="#00F5D4" stroke-width="1" stroke-dasharray="4 6" opacity="0.45"/>
+          <circle cx="126" cy="0" r="4.5" fill="#00F5D4" filter="url(#glowCyan)"/>
+          <circle cx="-126" cy="0" r="4" fill="#8B5CF6" filter="url(#glowCyan)"/>
+          <circle cx="0" cy="-44" r="3.5" fill="#3B82F6"/>
+        </g>
+        <g class="orbit-ring-rev">
+          <ellipse cx="0" cy="0" rx="105" ry="34" fill="none" stroke="#8B5CF6" stroke-width="1" stroke-dasharray="3 7" opacity="0.45" transform="rotate(-24)"/>
+          <circle cx="96" cy="-42" r="4" fill="#00F5D4" filter="url(#glowCyan)"/>
+          <circle cx="-96" cy="42" r="4" fill="#3B82F6" filter="url(#glowCyan)"/>
+        </g>
+      </g>
+
+      <!-- Bottom Isometric Slab: DATA -->
+      <g class="layer3">
+        <polygon points="190,208 280,238 190,268 100,238" fill="url(#slabTop3)" stroke="#3B82F6" stroke-width="1.3"/>
+        <polygon points="100,238 190,268 190,282 100,252" fill="#0F172A" fill-opacity="0.9" stroke="#3B82F6" stroke-width="1"/>
+        <polygon points="280,238 190,268 190,282 280,252" fill="#091120" fill-opacity="0.95" stroke="#3B82F6" stroke-width="1"/>
+        <text x="190" y="242" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#93C5FD" letter-spacing="1.5">01 · DATA</text>
+      </g>
+
+      <!-- Middle Isometric Slab: ML CORE + Glowing Sphere -->
+      <g class="layer2">
+        <polygon points="190,142 280,172 190,202 100,172" fill="url(#slabTop2)" stroke="#8B5CF6" stroke-width="1.4"/>
+        <polygon points="100,172 190,202 190,216 100,186" fill="#13112B" fill-opacity="0.9" stroke="#8B5CF6" stroke-width="1"/>
+        <polygon points="280,172 190,202 190,216 280,186" fill="#0B0E1E" fill-opacity="0.95" stroke="#8B5CF6" stroke-width="1"/>
+        <circle cx="190" cy="171" r="24" fill="url(#coreGlow)" class="core-orb"/>
+        <circle cx="190" cy="171" r="8" fill="#F8FAFC" filter="url(#glowCyan)"/>
+        <text x="190" y="191" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#DDD6FE" letter-spacing="1.3">02 · ML CORE</text>
+      </g>
+
+      <!-- Top Isometric Slab: API / DOCKER -->
+      <g class="layer1">
+        <polygon points="190,74 280,104 190,134 100,104" fill="url(#slabTop1)" stroke="#00F5D4" stroke-width="1.5"/>
+        <polygon points="100,104 190,134 190,148 100,118" fill="#08242C" fill-opacity="0.88" stroke="#00F5D4" stroke-width="1"/>
+        <polygon points="280,104 190,134 190,148 280,118" fill="#071923" fill-opacity="0.94" stroke="#00F5D4" stroke-width="1"/>
+        <text x="190" y="108" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#00F5D4" letter-spacing="1.2">03 · API / DOCKER</text>
+      </g>
+    </g>
+
+    <!-- Right HUD Panel -->
+    <g transform="translate(390, 32)">
+      <rect x="0" y="0" width="576" height="256" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#1E293B" stroke-width="1.2"/>
+      <!-- Glowing Corner Brackets -->
+      <path d="M0,18 L0,0 L18,0" fill="none" stroke="#00F5D4" stroke-width="2"/>
+      <path d="M558,0 L576,0 L576,18" fill="none" stroke="#8B5CF6" stroke-width="2"/>
+      <path d="M0,238 L0,256 L18,256" fill="none" stroke="#3B82F6" stroke-width="2"/>
+      <path d="M558,256 L576,256 L576,238" fill="none" stroke="#00F5D4" stroke-width="2"/>
+
+      <!-- Telemetry Bar -->
+      <rect x="20" y="18" width="536" height="28" rx="6" fill="#070B14" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="36" cy="32" r="4.5" fill="#00F5D4" filter="url(#glowCyan)" class="blink-led"/>
+      <text x="50" y="36" class="mono telemetry-pulse" font-size="11" font-weight="700" fill="#00F5D4" letter-spacing="1">STATUS: DEPLOYING PRODUCTION ML</text>
+      <text x="542" y="36" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">NODE // KALYANI · IN</text>
+
+      <!-- Name & Title -->
+      <text x="22" y="94" class="sans" font-size="38" font-weight="800" fill="#F8FAFC" letter-spacing="1.5">ANURUP SAMANTA</text>
+      <rect x="22" y="106" width="240" height="3" rx="1.5" fill="url(#neonLine)"/>
+      <text x="22" y="134" class="mono" font-size="14" font-weight="700" fill="#00F5D4" letter-spacing="0.8">DATA SCIENTIST  ·  MACHINE LEARNING ENGINEER</text>
+
+      <!-- Verified Bio Strip -->
+      <text x="22" y="164" class="sans" font-size="12.5" fill="#CBD5E1">B.Tech CST '26 (JIS College of Engineering) · AICTE OIB-SIP Data Science Intern</text>
+      <text x="22" y="184" class="sans" font-size="12" fill="#94A3B8">AWS Academy ML Foundations · NPTEL AI · Coursera Data Structures · LeetCode &amp; HackerRank</text>
+
+      <!-- Bottom Neon Stack Pills -->
+      <g transform="translate(22, 204)">
+        <rect x="0" y="0" width="132" height="28" rx="6" fill="#070B14" stroke="#00F5D4" stroke-width="1"/>
+        <text x="66" y="18" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#00F5D4">XGBoost · SARIMAX</text>
+
+        <rect x="142" y="0" width="144" height="28" rx="6" fill="#070B14" stroke="#3B82F6" stroke-width="1"/>
+        <text x="214" y="18" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#93C5FD">Scikit-learn · DL</text>
+
+        <rect x="296" y="0" width="146" height="28" rx="6" fill="#070B14" stroke="#8B5CF6" stroke-width="1"/>
+        <text x="369" y="18" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#DDD6FE">FastAPI · React · Docker</text>
+
+        <rect x="452" y="0" width="84" height="28" rx="6" fill="#00F5D4" fill-opacity="0.14" stroke="#00F5D4" stroke-width="1"/>
+        <text x="494" y="18" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#F8FAFC">REPOS ↗</text>
+      </g>
+    </g>
+
+    <!-- Sweeping Holographic Scanline -->
+    <rect x="0" y="0" width="1000" height="36" fill="url(#scanGrad)" class="scanline"/>
+  </g>
+</svg>

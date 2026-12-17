@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="100%" role="img" aria-label="California Housing Price Prediction HUD Card">
+  <defs>
+    <linearGradient id="bgCard3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="dropGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#00F5D4"/>
+    </linearGradient>
+    <filter id="glow3" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style><![CDATA[
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .led { animation: blink 1.4s ease-in-out infinite 0.6s; }
+      .meter-opt { transform-box: fill-box; transform-origin: left; animation: shrinkMeter 3.2s ease-in-out infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes shrinkMeter { 0% { transform: scaleX(1); } 55%, 100% { transform: scaleX(0.308); } }
+    ]]></style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="477" height="217" rx="12" fill="url(#bgCard3)" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M2,18 L2,2 L18,2" fill="none" stroke="#3B82F6" stroke-width="2.2"/>
+  <path d="M462,2 L478,2 L478,18" fill="none" stroke="#00F5D4" stroke-width="2.2"/>
+  <path d="M2,202 L2,218 L18,218" fill="none" stroke="#8B5CF6" stroke-width="2.2"/>
+  <path d="M462,218 L478,218 L478,202" fill="none" stroke="#3B82F6" stroke-width="2.2"/>
+
+  <circle cx="22" cy="24" r="4" fill="#3B82F6" filter="url(#glow3)" class="led"/>
+  <text x="34" y="28" class="mono" font-size="10.5" font-weight="700" fill="#93C5FD" letter-spacing="0.8">03 // CALIFORNIA HOUSING</text>
+  <text x="458" y="28" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">REGRESSION</text>
+
+  <text x="20" y="66" class="sans" font-size="27" font-weight="800" fill="#F8FAFC">RMSE ↓ 69.2%</text>
+  <text x="20" y="88" class="mono" font-size="11" fill="#94A3B8">8 numerical + 1 categorical feature</text>
+  <text x="20" y="106" class="sans" font-size="11.5" fill="#CBD5E1">Imputation · StandardScaler · R² benchmark</text>
+
+  <!-- Mini RMSE Drop Meter -->
+  <g transform="translate(278, 46)">
+    <rect x="0" y="0" width="182" height="76" rx="8" fill="#070B14" stroke="#1E293B" stroke-width="1"/>
+    <text x="12" y="20" class="mono" font-size="9" fill="#94A3B8">BASELINE RMSE</text>
+    <rect x="12" y="25" width="156" height="8" rx="4" fill="#1E293B"/>
+    <rect x="12" y="25" width="156" height="8" rx="4" fill="#8B5CF6" opacity="0.65"/>
+    <text x="12" y="49" class="mono" font-size="9" fill="#00F5D4">TUNED PIPELINE (-69.2%)</text>
+    <rect x="12" y="54" width="156" height="10" rx="5" fill="#1E293B"/>
+    <rect x="12" y="54" width="156" height="10" rx="5" fill="url(#dropGrad)" filter="url(#glow3)" class="meter-opt"/>
+  </g>
+
+  <g transform="translate(20, 134)">
+    <rect x="0" y="0" width="94" height="22" rx="5" fill="#0F172A" stroke="#3B82F6" stroke-width="0.9"/>
+    <text x="47" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#93C5FD">Scikit-learn</text>
+    <rect x="102" y="0" width="66" height="22" rx="5" fill="#0F172A" stroke="#00F5D4" stroke-width="0.9"/>
+    <text x="135" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#00F5D4">Scaling</text>
+    <rect x="176" y="0" width="84" height="22" rx="5" fill="#0F172A" stroke="#8B5CF6" stroke-width="0.9"/>
+    <text x="218" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#DDD6FE">Imputation</text>
+  </g>
+
+  <line x1="20" y1="170" x2="460" y2="170" stroke="#1E293B" stroke-width="1"/>
+  <text x="20" y="196" class="mono" font-size="10" fill="#94A3B8">REPRODUCIBLE REGRESSION BENCHMARK</text>
+  <rect x="316" y="179" width="144" height="26" rx="6" fill="#3B82F6" fill-opacity="0.16" stroke="#3B82F6" stroke-width="1"/>
+  <text x="388" y="196" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#93C5FD">[ LAUNCH REPO ↗ ]</text>
+</svg>

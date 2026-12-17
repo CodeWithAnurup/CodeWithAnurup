@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="100%" role="img" aria-label="Car Dekho ML Web App HUD Card">
+  <defs>
+    <linearGradient id="bgCard1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="curveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <filter id="glow1" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style><![CDATA[
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .led { animation: blink 1.4s ease-in-out infinite; }
+      .spark { stroke-dasharray: 220; stroke-dashoffset: 220; animation: drawLine 3.2s ease-in-out infinite; }
+      .bar1 { transform-box: fill-box; transform-origin: bottom; animation: barPulse 2.6s ease-in-out infinite 0s; }
+      .bar2 { transform-box: fill-box; transform-origin: bottom; animation: barPulse 2.6s ease-in-out infinite 0.25s; }
+      .bar3 { transform-box: fill-box; transform-origin: bottom; animation: barPulse 2.6s ease-in-out infinite 0.5s; }
+      .bar4 { transform-box: fill-box; transform-origin: bottom; animation: barPulse 2.6s ease-in-out infinite 0.75s; }
+      .bar5 { transform-box: fill-box; transform-origin: bottom; animation: barPulse 2.6s ease-in-out infinite 1s; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes drawLine { 0% { stroke-dashoffset: 220; } 55%, 100% { stroke-dashoffset: 0; } }
+      @keyframes barPulse { 0%, 100% { opacity: 0.45; transform: scaleY(0.88); } 50% { opacity: 0.95; transform: scaleY(1); } }
+    ]]></style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="477" height="217" rx="12" fill="url(#bgCard1)" stroke="#1E293B" stroke-width="1.5"/>
+  <!-- Glowing Corner Brackets -->
+  <path d="M2,18 L2,2 L18,2" fill="none" stroke="#00F5D4" stroke-width="2.2"/>
+  <path d="M462,2 L478,2 L478,18" fill="none" stroke="#8B5CF6" stroke-width="2.2"/>
+  <path d="M2,202 L2,218 L18,218" fill="none" stroke="#3B82F6" stroke-width="2.2"/>
+  <path d="M462,218 L478,218 L478,202" fill="none" stroke="#00F5D4" stroke-width="2.2"/>
+
+  <!-- Header Telemetry -->
+  <circle cx="22" cy="24" r="4" fill="#00F5D4" filter="url(#glow1)" class="led"/>
+  <text x="34" y="28" class="mono" font-size="10.5" font-weight="700" fill="#00F5D4" letter-spacing="0.8">01 // CAR DEKHO ML WEB APP</text>
+  <text x="458" y="28" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">5-FOLD CV</text>
+
+  <!-- Left Metric & Info -->
+  <text x="20" y="66" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">R² = 0.78</text>
+  <text x="20" y="88" class="mono" font-size="11" fill="#94A3B8">3,517 records · 29 car brands</text>
+  <text x="20" y="106" class="sans" font-size="11.5" fill="#CBD5E1">IQR capping · log1p · vehicle-age features</text>
+
+  <!-- Right Mini Visual: Animated Bars + Prediction Curve -->
+  <g transform="translate(278, 46)">
+    <rect x="0" y="0" width="182" height="76" rx="8" fill="#070B14" stroke="#1E293B" stroke-width="1"/>
+    <rect x="18" y="42" width="14" height="24" rx="2" fill="#3B82F6" class="bar1"/>
+    <rect x="44" y="34" width="14" height="32" rx="2" fill="#3B82F6" class="bar2"/>
+    <rect x="70" y="26" width="14" height="40" rx="2" fill="#8B5CF6" class="bar3"/>
+    <rect x="96" y="18" width="14" height="48" rx="2" fill="#00F5D4" class="bar4"/>
+    <rect x="122" y="12" width="14" height="54" rx="2" fill="#00F5D4" class="bar5"/>
+    <path d="M14,58 Q56,42 84,32 T164,14" fill="none" stroke="url(#curveGrad1)" stroke-width="2.2" filter="url(#glow1)" class="spark"/>
+    <circle cx="164" cy="14" r="3.5" fill="#00F5D4" filter="url(#glow1)" class="led"/>
+  </g>
+
+  <!-- Tech Pills -->
+  <g transform="translate(20, 134)">
+    <rect x="0" y="0" width="66" height="22" rx="5" fill="#0F172A" stroke="#00F5D4" stroke-width="0.9"/>
+    <text x="33" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#00F5D4">XGBoost</text>
+    <rect x="74" y="0" width="66" height="22" rx="5" fill="#0F172A" stroke="#3B82F6" stroke-width="0.9"/>
+    <text x="107" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#93C5FD">FastAPI</text>
+    <rect x="148" y="0" width="56" height="22" rx="5" fill="#0F172A" stroke="#8B5CF6" stroke-width="0.9"/>
+    <text x="176" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#DDD6FE">React</text>
+    <rect x="212" y="0" width="60" height="22" rx="5" fill="#0F172A" stroke="#3B82F6" stroke-width="0.9"/>
+    <text x="242" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#93C5FD">Docker</text>
+  </g>
+
+  <!-- Touch Target Footer -->
+  <line x1="20" y1="170" x2="460" y2="170" stroke="#1E293B" stroke-width="1"/>
+  <text x="20" y="196" class="mono" font-size="10" fill="#94A3B8">FULL-STACK REGRESSION SYSTEM</text>
+  <rect x="316" y="179" width="144" height="26" rx="6" fill="#00F5D4" fill-opacity="0.14" stroke="#00F5D4" stroke-width="1"/>
+  <text x="388" y="196" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#00F5D4">[ LAUNCH REPO ↗ ]</text>
+</svg>

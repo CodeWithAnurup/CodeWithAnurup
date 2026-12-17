@@ -1,0 +1,112 @@
+name: Interactive Endorsements
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  endorse:
+    if: startsWith(github.event.issue.title, '[ENDORSE]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Parse endorsement and update README counters
+        id: update
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const title = context.payload.issue.title || '';
+            const upper = title.toUpperCase();
+
+            let target = null;
+            let label = '';
+            let pattern = null;
+
+            if (upper.includes('XGBOOST') || upper.includes('ML')) {
+              target = 'ml';
+              label = 'ML & XGBoost';
+              pattern = /(Endorse_ML_%26_XGBoost-)(\d+)(-00F5D4)/;
+            } else if (upper.includes('FASTAPI') || upper.includes('DOCKER')) {
+              target = 'deploy';
+              label = 'FastAPI & Docker';
+              pattern = /(Endorse_FastAPI_%26_Docker-)(\d+)(-3B82F6)/;
+            } else if (upper.includes('GUESTBOOK')) {
+              target = 'guestbook';
+              label = 'Guestbook';
+              pattern = /(Sign_Guestbook-)(\d+)(-8B5CF6)/;
+            }
+
+            if (!target) {
+              core.setOutput('matched', 'false');
+              return;
+            }
+
+            const readmePath = 'README.md';
+            const content = fs.readFileSync(readmePath, 'utf8');
+            const startMarker = '<!-- ENDORSE_START -->';
+            const endMarker = '<!-- ENDORSE_END -->';
+            const startIdx = content.indexOf(startMarker);
+            const endIdx = content.indexOf(endMarker);
+
+            if (startIdx === -1 || endIdx === -1 || endIdx <= startIdx) {
+              core.setFailed('Could not find ENDORSE_START / ENDORSE_END markers in README.md');
+              return;
+            }
+
+            const block = content.slice(startIdx, endIdx);
+            const match = block.match(pattern);
+            if (!match) {
+              core.setFailed(`Could not match endorsement badge for ${label}`);
+              return;
+            }
+
+            const nextCount = Number(match[2]) + 1;
+            const updatedBlock = block.replace(pattern, `$1${nextCount}$3`);
+            const updatedContent = content.slice(0, startIdx) + updatedBlock + content.slice(endIdx);
+            fs.writeFileSync(readmePath, updatedContent, 'utf8');
+
+            core.setOutput('matched', 'true');
+            core.setOutput('label', label);
+            core.setOutput('count', String(nextCount));
+
+      - name: Commit and push updated README
+        if: steps.update.outputs.matched == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: increment ${{ steps.update.outputs.label }} endorsement to ${{ steps.update.outputs.count }} [skip ci]"
+            git push
+          fi
+
+      - name: Thank user and close issue
+        if: steps.update.outputs.matched == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const user = context.payload.issue.user.login;
+            const label = '${{ steps.update.outputs.label }}';
+            const count = '${{ steps.update.outputs.count }}';
+
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `Thanks @${user}! Your **${label}** endorsement has been recorded on the profile cockpit (new count: **${count}**).`
+            });
+
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed',
+              state_reason: 'completed'
+            });

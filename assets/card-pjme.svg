@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220" width="100%" role="img" aria-label="PJME Energy Demand Forecasting HUD Card">
+  <defs>
+    <linearGradient id="bgCard2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="55%" stop-color="#00F5D4"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style><![CDATA[
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .led { animation: blink 1.4s ease-in-out infinite 0.3s; }
+      .wave-hist { stroke-dasharray: 210; stroke-dashoffset: 210; animation: drawWave 3s ease-in-out infinite; }
+      .wave-fore { stroke-dasharray: 5 4; animation: flowDash 1.2s linear infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @keyframes drawWave { 0% { stroke-dashoffset: 210; } 60%, 100% { stroke-dashoffset: 0; } }
+      @keyframes flowDash { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -18; } }
+    ]]></style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="477" height="217" rx="12" fill="url(#bgCard2)" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M2,18 L2,2 L18,2" fill="none" stroke="#8B5CF6" stroke-width="2.2"/>
+  <path d="M462,2 L478,2 L478,18" fill="none" stroke="#00F5D4" stroke-width="2.2"/>
+  <path d="M2,202 L2,218 L18,218" fill="none" stroke="#00F5D4" stroke-width="2.2"/>
+  <path d="M462,218 L478,218 L478,202" fill="none" stroke="#3B82F6" stroke-width="2.2"/>
+
+  <circle cx="22" cy="24" r="4" fill="#8B5CF6" filter="url(#glow2)" class="led"/>
+  <text x="34" y="28" class="mono" font-size="10.5" font-weight="700" fill="#DDD6FE" letter-spacing="0.8">02 // PJME ENERGY FORECASTING</text>
+  <text x="458" y="28" text-anchor="end" class="mono" font-size="10" fill="#94A3B8">TIME SERIES</text>
+
+  <text x="20" y="66" class="sans" font-size="28" font-weight="800" fill="#F8FAFC">SARIMAX</text>
+  <text x="20" y="88" class="mono" font-size="11" fill="#94A3B8">145K+ hourly regional MW records</text>
+  <text x="20" y="106" class="sans" font-size="11.5" fill="#CBD5E1">ADF stationarity · seasonal decomposition</text>
+
+  <!-- Mini Sine Wave Forecast Visual -->
+  <g transform="translate(278, 46)">
+    <rect x="0" y="0" width="182" height="76" rx="8" fill="#070B14" stroke="#1E293B" stroke-width="1"/>
+    <line x1="12" y1="38" x2="170" y2="38" stroke="#1E293B" stroke-width="1" stroke-dasharray="2 3"/>
+    <line x1="124" y1="8" x2="124" y2="68" stroke="#8B5CF6" stroke-width="1" opacity="0.5"/>
+    <path d="M12,42 Q26,18 40,38 T68,38 T96,38 T124,36" fill="none" stroke="url(#waveGrad)" stroke-width="2.2" filter="url(#glow2)" class="wave-hist"/>
+    <path d="M124,36 Q138,16 150,38 T170,30" fill="none" stroke="#00F5D4" stroke-width="2" class="wave-fore"/>
+    <circle cx="124" cy="36" r="3" fill="#8B5CF6" filter="url(#glow2)"/>
+  </g>
+
+  <g transform="translate(20, 134)">
+    <rect x="0" y="0" width="66" height="22" rx="5" fill="#0F172A" stroke="#8B5CF6" stroke-width="0.9"/>
+    <text x="33" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#DDD6FE">SARIMAX</text>
+    <rect x="74" y="0" width="76" height="22" rx="5" fill="#0F172A" stroke="#00F5D4" stroke-width="0.9"/>
+    <text x="112" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#00F5D4">ADF Test</text>
+    <rect x="158" y="0" width="84" height="22" rx="5" fill="#0F172A" stroke="#3B82F6" stroke-width="0.9"/>
+    <text x="200" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#93C5FD">ACF / PACF</text>
+  </g>
+
+  <line x1="20" y1="170" x2="460" y2="170" stroke="#1E293B" stroke-width="1"/>
+  <text x="20" y="196" class="mono" font-size="10" fill="#94A3B8">HOURLY GRID LOAD PIPELINE</text>
+  <rect x="316" y="179" width="144" height="26" rx="6" fill="#8B5CF6" fill-opacity="0.16" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="388" y="196" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#DDD6FE">[ LAUNCH REPO ↗ ]</text>
+</svg>
