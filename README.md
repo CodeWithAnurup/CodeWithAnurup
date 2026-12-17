@@ -123,25 +123,28 @@
 
 ---
 
-### 🗂️ Recruiter Dossier
+### 🗂️ Recruiter Telemetry Dossier
+
+<p align="center">
+  <img src="./assets/dossier-hud.svg" width="100%" alt="Candidate Telemetry Dossier — Education, Experience, Certifications, and Domain Matrix" />
+</p>
 
 <details>
-<summary><strong>Click to expand Education, Experience, Certifications &amp; Full Stack</strong></summary>
+<summary><strong>⚡ Expand Full Stack Matrix &amp; Credential Specifications</strong></summary>
 
 <br/>
 
-- **Education:** B.Tech in Computer Science &amp; Technology — JIS College of Engineering, Kalyani, WB (Graduating July 2026)
-- **Experience:** 1-Month Virtual Internship in Data Science — AICTE OIB-SIP
-- **Certifications:**
-  - Machine Learning Foundations — AWS Academy (Jan 2024)
-  - Fundamentals of AI — NPTEL (Jul–Oct 2024)
-  - Data Structures — Coursera (Jan 2024)
-- **Competitive Programming:** Active problem solver on LeetCode &amp; HackerRank
-- **Engineering Stack:**
-  - **Languages:** Python, SQL, C, HTML, CSS
-  - **ML &amp; Data:** Scikit-learn, XGBoost, SARIMAX, Pandas, NumPy, Matplotlib, Seaborn, Deep Learning &amp; Neural Networks
-  - **Deployment &amp; Tools:** FastAPI, React, Docker, MySQL, Git, GitHub
-- **Languages:** English (Professional) · Bengali (Native) · Hindi (Conversational)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,sklearn,c,html,css,fastapi,react,docker,mysql,git,github,vscode&theme=dark&perline=12" alt="Engineering Stack Icons" />
+</p>
+
+| Subsystem | Verified Specifications |
+| :--- | :--- |
+| **🎓 Academic &amp; Field Ops** | <strong>B.Tech in Computer Science &amp; Technology</strong> — JIS College of Engineering, Kalyani, WB (Graduating July 2026)<br/><strong>AICTE OIB-SIP Virtual Internship</strong> — Data Science (1 Month) |
+| **🏅 Certifications** | <code>AWS Academy</code> Machine Learning Foundations (Jan 2024) · <code>NPTEL</code> Fundamentals of AI (Jul–Oct 2024) · <code>Coursera</code> Data Structures (Jan 2024) |
+| **🧠 ML &amp; Data Core** | <code>Python</code> <code>Scikit-learn</code> <code>XGBoost</code> <code>SARIMAX</code> <code>Pandas</code> <code>NumPy</code> <code>Matplotlib</code> <code>Seaborn</code> <code>Deep Learning &amp; Neural Networks</code> |
+| **🚀 Deployment &amp; Systems** | <code>FastAPI</code> <code>React</code> <code>Docker</code> <code>SQL</code> <code>MySQL</code> <code>C</code> <code>HTML</code> <code>CSS</code> <code>Git</code> <code>GitHub</code> |
+| **⚔️ DSA &amp; Languages** | Active problem solver on <strong>LeetCode &amp; HackerRank</strong> · English (Professional) · Bengali (Native) · Hindi (Conversational) |
 
 </details>
 
