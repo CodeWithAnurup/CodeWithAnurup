@@ -1,328 +1,149 @@
-<!-- ╔══════════════════════════════════════════════════════════════╗ -->
-<!-- ║                   🌟 ANURUP SAMANTA 🌟                     ║ -->
-<!-- ║              Modern GitHub Profile README                   ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:00F5D4&height=190&section=header&text=Anurup%20Samanta&fontSize=44&fontColor=F8FAFC&animation=twinkling&fontAlignY=35&desc=Data%20Scientist%20%7C%20Machine%20Learning%20Engineer&descAlignY=58&descSize=17&descColor=00F5D4" alt="Anurup Samanta" width="100%" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=1100&color=00F5D4&center=true&vCenter=true&width=760&lines=Production-grade+ML+pipelines%3A+XGBoost%2C+SARIMAX%2C+Scikit-learn;Full-stack+ML+deployment%3A+FastAPI%2C+React+%26+Docker+containers;B.Tech+CST+'26+%C2%B7+JIS+College+of+Engineering%2C+Kalyani;Active+algorithmic+problem+solver+%C2%B7+LeetCode+%26+HackerRank" alt="Typing SVG" />
+</p>
 
-<!-- ═══════════════════ ANIMATED HEADER BANNER ═══════════════════ -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/anurup-samanta"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:anurupsamanta62@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/YOUR_LEETCODE_HANDLE"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://hackerrank.com/YOUR_HACKERRANK_HANDLE"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
+  <img src="https://komarev.com/ghpvc/?username=CodeWithAnurup&style=for-the-badge&color=00F5D4&label=Profile+Views" alt="Profile Views" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,25:FCA311,50:E040FB,75:00D2FF,100:00F5A0&height=220&section=header&text=Anurup%20Samanta&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=🚀%20BTech%20CST%20%7C%20Python%20Developer%20%7C%20ML%20Enthusiast%20%7C%20Data%20Scientist&descAlignY=55&descSize=18&descColor=FFFFFF" width="100%"/>
+<p align="center"><strong>Engineering end-to-end ML systems: raw data &rarr; statistical validation &rarr; containerised APIs &rarr; interactive decision apps.</strong></p>
 
-<!-- ═══════════════════ ANIMATED TYPING ═══════════════════ -->
+<p align="center">
+  <img src="./assets/ml-architecture.svg" width="100%" alt="End-to-End ML Architecture Pipeline" />
+</p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FCA311&center=true&vCenter=true&width=800&height=50&lines=%F0%9F%91%8B+Hey+there!+I'm+Anurup+Samanta;%F0%9F%92%BB+Building+the+future+with+code;%F0%9F%A4%96+Machine+Learning+%7C+Data+Science;%F0%9F%8E%A8+Turning+data+into+stories" alt="Typing SVG" />
-</a>
+---
 
-<!-- ═══════════════════ PROFILE VIEWS & SOCIAL ═══════════════════ -->
+### 🚀 Flagship ML Portfolio
 
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=CodeWithAnurup&style=for-the-badge&color=FF6B6B&label=PROFILE+VIEWS)](https://github.com/CodeWithAnurup)
-[![GitHub followers](https://img.shields.io/badge/followers-2-FCA311?style=for-the-badge&color=FCA311&labelColor=1a1b27&logo=github)](https://github.com/CodeWithAnurup?tab=followers)
-[![GitHub Stars](https://img.shields.io/badge/stars-9-E040FB?style=for-the-badge&color=E040FB&labelColor=1a1b27&logo=github)](https://github.com/CodeWithAnurup)
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                      🎯 ABOUT ME SECTION                      -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" alt="Technologist" width="30" /> &nbsp;About Me
-
-<table>
+<table width="100%">
   <tr>
-    <td width="55%" valign="top">
-
-```yaml
-name: Anurup Samanta
-located_in: India 🇮🇳
-education: BTech in Computer Science & Technology
-current_focus: Machine Learning & Data Science
-
-interests:
-  - 🐍 Python Development
-  - 🤖 Machine Learning
-  - 📊 Data Science & Analytics
-  - 🌐 Web Development
-  - 🧠 AI & Deep Learning
-
-fun_fact: "I debug with coffee ☕ and deploy with courage 🚀"
-```
-
-</td>
-<td width="45%" valign="middle" align="center">
-  <img src="./assets/coding.gif" width="360" alt="Coding Timelapse"/>
-</td>
-</tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏎️ Car Dekho — Full-Stack ML Web App</h3>
+      <p align="center"><strong>R² = 0.78</strong> | 3,517 records | 29 brands<br/><code>XGBoost</code> <code>FastAPI</code> <code>React</code> <code>Docker</code></p>
+      <ul>
+        <li>Built an end-to-end used-car resale price prediction system across 29 brands on 3,517 cleaned records</li>
+        <li>Engineered deduplication, IQR outlier capping, <code>log1p</code> target transform, brand extraction, and vehicle-age features</li>
+        <li>Benchmarked Linear Regression, Random Forest, and XGBoost via 5-fold CV (selected XGBoost)</li>
+        <li>Shipped a FastAPI REST API backend, React frontend, and Docker container setup</li>
+      </ul>
+      <p align="center"><a href="https://github.com/CodeWithAnurup/Car-Valuation-ML"><strong>Explore Repository &rarr;</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">⚡ PJME Energy Demand Forecasting</h3>
+      <p align="center"><strong>SARIMAX</strong> | 145K+ hourly records<br/><code>Time Series</code> <code>Seasonal Decomposition</code> <code>ADF Test</code></p>
+      <ul>
+        <li>Engineered an end-to-end hourly regional electricity load forecasting pipeline</li>
+        <li>Validated series stationarity with rolling statistics and ADF testing alongside seasonal decomposition</li>
+        <li>Built SARIMAX models benchmarked against naive baselines with ACF/PACF tuning</li>
+        <li>Verified model stability through systematic residual diagnostics</li>
+      </ul>
+      <p align="center"><a href="https://github.com/CodeWithAnurup/PJME-Energy-Demand-Forecasting"><strong>Explore Repository &rarr;</strong></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏠 California Housing Price Prediction</h3>
+      <p align="center"><strong>RMSE &darr; 69.2%</strong> | 8 numerical + 1 categorical<br/><code>Scikit-learn</code> <code>Regression</code> <code>Feature Engineering</code></p>
+      <ul>
+        <li>Delivered an end-to-end regression pipeline across 8 numerical and 1 categorical features</li>
+        <li>Applied missing-value imputation, categorical encoding, and standard feature scaling</li>
+        <li>Cut prediction RMSE by 69.2% through disciplined preprocessing and feature transformations</li>
+        <li>Benchmarked candidate regressors on RMSE and R² for reproducible model selection</li>
+      </ul>
+      <p align="center"><a href="https://github.com/CodeWithAnurup/california-housing-price-prediction"><strong>Explore Repository &rarr;</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🏦 Bank Customer Churn Prediction</h3>
+      <p align="center"><strong>ROC-AUC</strong> | Binary classification<br/><code>Logistic Regression</code> <code>Random Forest</code> <code>Scikit-learn</code></p>
+      <ul>
+        <li>Constructed a binary classification pipeline identifying high-risk banking customers</li>
+        <li>Executed categorical encoding and correlation analysis to isolate churn drivers</li>
+        <li>Trained and compared Logistic Regression and Random Forest classifiers</li>
+        <li>Evaluated models across Confusion Matrix, Precision, Recall, and ROC-AUC metrics</li>
+      </ul>
+      <p align="center"><a href="https://github.com/CodeWithAnurup/Churn-Prediction"><strong>Explore Repository &rarr;</strong></a></p>
+    </td>
+  </tr>
 </table>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                   🛠️ TECH SKILLS SECTION                      -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+> **📊 Pinned Repository #5 — Diwali Sales Exploratory Data Analysis (EDA)**  
+> Cleaned retail transaction records and segmented customer purchasing behavior across age group, gender, occupation, and state with Seaborn &amp; Matplotlib visualisations for targeted marketing.  
+> 🔗 <a href="https://github.com/CodeWithAnurup/Diwali-sales-DS-project"><strong>Explore Repository &rarr;</strong></a>
+
+---
+
+### ⚙️ Core Engineering Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,sklearn,c,html,css,fastapi,react,docker,mysql,git,github,vscode&theme=dark&perline=12" alt="Core Engineering Stack Icons" />
+</p>
+
+| Category | Technologies |
+| :--- | :--- |
+| **ML &amp; Statistics** | Python, Scikit-learn, XGBoost, SARIMAX, Deep Learning &amp; Neural Networks, Statistics, Linear Algebra, Feature Engineering |
+| **Visualisation &amp; BI** | Pandas, NumPy, Matplotlib, Seaborn, Data Cleaning, Preprocessing, Exploratory Data Analysis |
+| **Deployment &amp; DB** | FastAPI, React, Docker, SQL, MySQL, C, HTML, CSS, Git, GitHub, Jupyter Notebook, VS Code |
+| **AI-Accelerated Dev** | ChatGPT, Claude, Gemini, Google Antigravity |
+
+---
+
+### 📋 Recruiter Snapshot
+
+<details>
+<summary><strong>Click to expand verified education, experience, certifications &amp; languages</strong></summary>
 
 <br/>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Skills" width="30" /> &nbsp;Tech Stack & Tools
-
-<div align="center">
-
-<!-- ─────────── LANGUAGES ─────────── -->
-
-<h3>🔤 Languages</h3>
-
-<a href="https://www.python.org/" target="_blank"><img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=306998" alt="Python" /></a>&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>&nbsp;
-<a href="https://www.w3.org/html/" target="_blank"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>&nbsp;
-<a href="https://www.w3schools.com/css/" target="_blank"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>&nbsp;
-<a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" /></a>&nbsp;
-
-<!-- ─────────── ML & DATA SCIENCE ─────────── -->
-
-<h3>🤖 Machine Learning & Data Science</h3>
-
-<a href="https://scikit-learn.org/" target="_blank"><img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" /></a>&nbsp;
-<a href="https://pandas.pydata.org/" target="_blank"><img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /></a>&nbsp;
-<a href="https://numpy.org/" target="_blank"><img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" /></a>&nbsp;
-<a href="https://matplotlib.org/" target="_blank"><img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" /></a>&nbsp;
-<a href="https://seaborn.pydata.org/" target="_blank"><img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" /></a>&nbsp;
-<a href="https://jupyter.org/" target="_blank"><img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" /></a>&nbsp;
-
-<!-- ─────────── TOOLS ─────────── -->
-
-<h3>⚙️ Tools & Platforms</h3>
-
-<a href="https://git-scm.com/" target="_blank"><img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /></a>&nbsp;
-<a href="https://github.com/" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;
-<a href="https://code.visualstudio.com/" target="_blank"><img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" /></a>&nbsp;
-<a href="https://colab.research.google.com/" target="_blank"><img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=google-colab&logoColor=white" alt="Google Colab" /></a>&nbsp;
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--               📊 SKILLS CHART (RADAR CHART)                   -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Chart" width="30" /> &nbsp;Skills Chart
-
-<div align="center">
-
-<table align="center">
-<tr>
-<td align="center">
-  <img src="https://progress-bar.xyz/85/?title=Python&width=250&color=00D2FF" alt="Python 85%" />
-</td>
-<td align="center">
-  <img src="https://progress-bar.xyz/75/?title=ML%2FAI&width=250&color=E040FB" alt="ML/AI 75%" />
-</td>
-</tr>
-<tr>
-<td align="center">
-  <img src="https://progress-bar.xyz/78/?title=Data%20Science&width=250&color=00F5A0" alt="Data Science 78%" />
-</td>
-<td align="center">
-  <img src="https://progress-bar.xyz/82/?title=Pandas&width=250&color=FCA311" alt="Pandas 82%" />
-</td>
-</tr>
-<tr>
-<td align="center">
-  <img src="https://progress-bar.xyz/72/?title=HTML%2FCSS&width=250&color=FF6B6B" alt="HTML/CSS 72%" />
-</td>
-<td align="center">
-  <img src="https://progress-bar.xyz/62/?title=JavaScript&width=250&color=FCA311" alt="JavaScript 62%" />
-</td>
-</tr>
-<tr>
-<td align="center">
-  <img src="https://progress-bar.xyz/75/?title=NumPy&width=250&color=00D2FF" alt="NumPy 75%" />
-</td>
-<td align="center">
-  <img src="https://progress-bar.xyz/68/?title=Scikit-Learn&width=250&color=00F5A0" alt="Scikit-Learn 68%" />
-</td>
-</tr>
-<tr>
-<td align="center">
-  <img src="https://progress-bar.xyz/75/?title=Git%2FGitHub&width=250&color=E040FB" alt="Git/GitHub 75%" />
-</td>
-<td align="center">
-  <img src="https://progress-bar.xyz/82/?title=Jupyter&width=250&color=FF6B6B" alt="Jupyter 82%" />
-</td>
-</tr>
-</table>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                   💫 SOFT SKILLS SECTION                       -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Star-Struck.png" alt="Soft Skills" width="30" /> &nbsp;Soft Skills & Superpowers
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="200">
-<img src="https://img.shields.io/badge/🧠_Adaptiveness-FF6B6B?style=for-the-badge&labelColor=1a1b27" alt="Adaptiveness"/>
-<br/><br/>
-<b>Quick learner who thrives in</b>
-<br/><b>evolving environments</b>
-</td>
-<td align="center" width="200">
-<img src="https://img.shields.io/badge/💬_Prompting-FCA311?style=for-the-badge&labelColor=1a1b27" alt="Prompting"/>
-<br/><br/>
-<b>Expert at crafting precise</b>
-<br/><b>AI prompts for results</b>
-</td>
-<td align="center" width="200">
-<img src="https://img.shields.io/badge/🎵_Vibe_Coding-E040FB?style=for-the-badge&labelColor=1a1b27" alt="Vibe Coding"/>
-<br/><br/>
-<b>Coding in flow state with</b>
-<br/><b>music & good vibes</b>
-</td>
-</tr>
-<tr>
-<td align="center" width="200">
-<img src="https://img.shields.io/badge/🗣️_Communication-00D2FF?style=for-the-badge&labelColor=1a1b27" alt="Communication"/>
-<br/><br/>
-<b>Clear, concise & effective</b>
-<br/><b>tech communication</b>
-</td>
-<td align="center" width="200">
-<img src="https://img.shields.io/badge/🤝_Team_Player-00F5A0?style=for-the-badge&labelColor=1a1b27" alt="Team Player"/>
-<br/><br/>
-<b>Collaborative mindset with</b>
-<br/><b>strong team synergy</b>
-</td>
-<td align="center" width="200">
-<img src="https://img.shields.io/badge/🔍_Problem_Solver-FF85A2?style=for-the-badge&labelColor=1a1b27" alt="Problem Solver"/>
-<br/><br/>
-<b>Analytical thinking to</b>
-<br/><b>crack complex problems</b>
-</td>
-</tr>
-</table>
-
-</div>
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!-- 📈 GITHUB STATS -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<br>
-
-<h2 align="left">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Chart%20Increasing.png" width="30">
-  GitHub Stats
-</h2>
-
-<div align="center">
-
-<table>
-<tr>
-
-<td align="center">
-
-<img
-src="https://gh-readme-stats.vercel.app/api?username=CodeWithAnurup&show_icons=true&theme=radical&bg_color=0d1117&border_color=FF6B6B&title_color=FF6B6B&icon_color=FCA311&text_color=c9d1d9&ring_color=E040FB&hide_border=false&count_private=true&include_all_commits=true"
-alt="GitHub Stats"
-/>
-
-</td>
-
-<td align="center">
-
-<img
-src="https://streak-stats.demolab.com?user=CodeWithAnurup&theme=radical&background=0d1117&border=FCA311&stroke=FCA311&ring=FF6B6B&fire=FF6B6B&currStreakNum=FFFFFF&sideNums=FCA311&currStreakLabel=E040FB&sideLabels=E040FB&dates=c9d1d9&amp;v=2"
-alt="GitHub Streak"
-/>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td colspan="2" align="center">
-
-<br>
-
-<img
-src="https://gh-readme-stats.vercel.app/api/top-langs/?username=CodeWithAnurup&layout=compact&theme=radical&bg_color=0d1117&border_color=FF6B6B&title_color=FF6B6B&text_color=c9d1d9&hide_border=false"
-alt="Top Languages"
-/>
-
-</td>
-
-</tr>
-
-</table>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                  🐍 CONTRIBUTION SNAKE                        -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" alt="Snake" width="30" /> &nbsp;Contribution Graph
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeWithAnurup/CodeWithAnurup/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeWithAnurup/CodeWithAnurup/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/CodeWithAnurup/CodeWithAnurup/output/github-snake-dark.svg" width="100%"/>
-</picture>
-
-</div>
-
-
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                   🤝 CONNECT WITH ME                          -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<br/>
-
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="30" /> &nbsp;Let's Connect!
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-anurupsamanta62@gmail.com-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b27)](mailto:anurupsamanta62@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anurup_Samanta-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27)](https://www.linkedin.com/in/anurup-samanta)
-[![GitHub](https://img.shields.io/badge/GitHub-CodeWithAnurup-FCA311?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27)](https://github.com/CodeWithAnurup)
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                    💖 SUPPORT                                  -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<br/>
-
-<div align="center">
-
-### 💖 If you like my work, consider giving a ⭐!
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Sparkling%20Heart.png" alt="Heart" width="40" />
-
-**"Code is poetry, data is the canvas, and ML is the brush."**
-
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Sparkling%20Heart.png" alt="Heart" width="40" />
-
-</div>
-
-<!-- ═══════════════════ ANIMATED FOOTER ═══════════════════ -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,25:FCA311,50:E040FB,75:00D2FF,100:00F5A0&height=120&section=footer" width="100%"/>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--              ✨ Made with ❤️ by Anurup Samanta ✨              -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+- **Education:** B.Tech in Computer Science &amp; Technology — JIS College of Engineering, Kalyani, WB (Graduating July 2026)
+- **Experience:** 1-Month Virtual Internship in Data Science — AICTE OIB-SIP
+- **Certifications:**
+  - Machine Learning Foundations — AWS Academy (Jan 2024)
+  - Fundamentals of AI — NPTEL (Jul–Oct 2024)
+  - Data Structures — Coursera (Jan 2024)
+- **Competitive Programming:** Active problem solver on LeetCode &amp; HackerRank
+- **Languages:** English (Professional) · Bengali (Native) · Hindi (Conversational)
+
+</details>
+
+---
+
+### 📈 Live Engineering Metrics
+
+<p align="center">
+  <img src="https://gh-readme-stats.vercel.app/api?username=CodeWithAnurup&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=F8FAFC&icon_color=3B82F6&count_private=true&include_all_commits=true" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=CodeWithAnurup&theme=tokyonight&hide_border=true&background=0D1117&stroke=30363D&ring=00F5D4&fire=00F5D4&currStreakNum=F8FAFC&currStreakLabel=00F5D4&sideNums=F8FAFC&sideLabels=94A3B8&dates=94A3B8" height="165" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://gh-readme-stats.vercel.app/api/top-langs/?username=CodeWithAnurup&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5D4&text_color=F8FAFC" height="165" alt="Top Languages" />
+  <!-- Uncomment after replacing YOUR_LEETCODE_HANDLE:
+  <img src="https://leetcode-stats-api.vercel.app/YOUR_LEETCODE_HANDLE?theme=tokyonight" height="165" alt="LeetCode Stats" />
+  -->
+</p>
+
+---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeWithAnurup/CodeWithAnurup/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeWithAnurup/CodeWithAnurup/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/CodeWithAnurup/CodeWithAnurup/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:1E3A8A,100:0D1117&height=120&section=footer&animation=twinkling" alt="Footer Wave" width="100%" />
+</p>
